@@ -1,0 +1,23 @@
+# Maven / derleme çıktısı
+target/
+build/
+*.class
+*.war
+*.jar
+
+# IDE
+.classpath
+.project
+.settings/
+.metadata/
+.idea/
+*.iml
+.vscode/
+
+# Ortam
+.env
+*.log
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
