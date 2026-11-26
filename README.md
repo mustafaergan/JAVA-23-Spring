@@ -21,7 +21,7 @@ yönetim sitesi ve JSF/PrimeFaces ile laboratuvar bilgisayarlarını listeleyen 
 
 - Java 8, Maven
 - `ServerManagement`: Spring Boot 1.5.6, Spring Security, Spring Data JPA (Hibernate), Thymeleaf, MySQL,
-  Lombok 1.16.18, Gson 2.8.2, Bootstrap 4 (beta), jQuery
+  Lombok 1.16.18, Gson 2.8.9, Bootstrap 4 (beta), jQuery
 - `BilgisayarLab`: JSF 2.1.7, PrimeFaces 6.1, Apache POI 3.7, `war` paketleme
 
 ## Çalıştırma
